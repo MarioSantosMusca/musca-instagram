@@ -34,6 +34,18 @@
       "tipo": "carrossel"
     },
     {
+      "id": "g01-alimentos",
+      "tipo": "feed",
+      "imagens": [
+        "G01-Alimentos.jpg"
+      ],
+      "legenda": "Na indústria de alimentos e bebidas, água é ingrediente, é limpeza e é resfriamento.\n\nE é também um dos custos que menos se enxerga no dia a dia.\n\nCom a medição em tempo real da Musca:\n→ vazão por ponto de consumo\n→ alerta quando o consumo foge do padrão\n→ relatórios por período, prontos para a gestão\n\nComente ÁGUA e mostramos como medir na sua planta.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #IndustriaDeAlimentos #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "03-custo-da-parada",
       "imagens": [
         "F03-Custo-da-parada.jpg"
@@ -52,6 +64,18 @@
         "E01-Remote-ops.jpg"
       ],
       "legenda": "Quantas visitas da sua equipe no último mês terminaram em um simples reset?\n\nCada deslocamento desses custa tempo de técnico, combustível e um chamado a menos atendido.\n\nCom a Musca:\n→ alertas em tempo real de cada elevador\n→ o técnico restabelece remotamente pela plataforma\n→ o Levi resolve sozinho o que for seguro resolver\n\nSua equipe vai a campo só quando precisa de verdade.\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "g02-hospitais",
+      "tipo": "feed",
+      "imagens": [
+        "G02-Hospitais.jpg"
+      ],
+      "legenda": "Um hospital não fecha. O consumo de gás e água também não.\n\nCozinha, lavanderia, aquecimento — tudo funcionando 24 horas.\n\nCom a Musca, gás e água são medidos o tempo todo, com alerta na hora em que algo foge do padrão. Vazamento não espera a próxima conta para aparecer.\n\nComente HOSPITAL e conversamos sobre a sua estrutura.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #GestaoHospitalar #Facilities #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
@@ -82,6 +106,18 @@
       "tipo": "feed"
     },
     {
+      "id": "g03-hoteis",
+      "tipo": "feed",
+      "imagens": [
+        "G03-Hoteis.jpg"
+      ],
+      "legenda": "Cada banho de hóspede tem duas contas: água e gás.\n\nCom a Musca, você vê o consumo por área — blocos, cozinha, lavanderia — e recebe alerta de vazamento, inclusive durante a madrugada.\n\nMenos surpresa na conta. Mais argumento no relatório de sustentabilidade.\n\nComente HOTEL e te mostramos como funciona.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #Hotelaria #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "e02-resgate-remoto",
       "tipo": "feed",
       "imagens": [
@@ -106,6 +142,18 @@
       "tipo": "feed"
     },
     {
+      "id": "g04-lavanderias",
+      "tipo": "feed",
+      "imagens": [
+        "G04-Lavanderias.jpg"
+      ],
+      "legenda": "Em lavanderia industrial, água e gás são o próprio custo da operação.\n\nMedindo por máquina e por turno, fica claro qual ciclo gasta mais — e dá para corrigir antes da próxima fatura.\n\nA Musca avisa quando um turno foge do padrão.\n\nComente CONSUMO e conversamos sobre a sua lavanderia.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #LavanderiaIndustrial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "07-smart-meters",
       "imagens": [
         "F07-Smart-meters.jpg"
@@ -124,6 +172,18 @@
         "E03-Mesma-equipe.jpg"
       ],
       "legenda": "Crescer a carteira de elevadores sem crescer a equipe na mesma proporção.\n\nO Levi, técnico virtual da Musca, acompanha cada elevador 24 horas e avisa no Telegram, WhatsApp, SMS ou e-mail.\n\nE as regras de anomalia que sua equipe cria valem para toda a base instalada, em tempo real.\n\nComente LEVI e a gente te mostra ao vivo.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #TecnicoVirtual #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "g05-fornos",
+      "tipo": "feed",
+      "imagens": [
+        "G05-Fornos.jpg"
+      ],
+      "legenda": "Forno ligado 24 horas. Você sabe quanto gás ele queima por hora?\n\nEm cerâmica, vidro e metalurgia, o gás é um dos maiores custos. E um desvio de consumo pode passar semanas sem ninguém perceber.\n\nCom a Musca:\n→ consumo de gás por equipamento, em tempo real\n→ alerta quando um forno sai do padrão do turno\n→ relatórios em PDF e Excel\n\nComente GÁS e mostramos como medir.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #Ceramica #Vidro #Metalurgia #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
@@ -154,6 +214,18 @@
       "tipo": "feed"
     },
     {
+      "id": "g06-textil",
+      "tipo": "feed",
+      "imagens": [
+        "G06-Textil.jpg"
+      ],
+      "legenda": "Tinturaria: quanta água custa cada lote?\n\nMedir a água por processo ajuda a cortar desperdício — e a comprovar o resultado no relatório ESG.\n\nA Musca mede em tempo real, alerta quando há desvio e gera relatórios em PDF e Excel.\n\nComente ESG e enviamos um exemplo de relatório.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #IndustriaTextil #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "e04-relatorio-sindico",
       "tipo": "feed",
       "imagens": [
@@ -182,6 +254,17 @@
       "video": "reel-06-elevador-sem-deslocamento.mp4",
       "imagens": [],
       "legenda": "Chamado de elevador parado às 21h47. Resolvido às 21h51 — sem ninguém sair da base.\n\nIsso é Remote Ops: alerta em tempo real, técnico atuando pela plataforma e o Levi ajudando no diagnóstico.\n\n(Horários do vídeo são um exemplo ilustrativo.)\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-07-vazamento-noturno",
+      "tipo": "reel",
+      "video": "reel-07-vazamento-noturno.mp4",
+      "imagens": [],
+      "legenda": "Fábrica fechada às 2h da manhã. E o medidor de água continua girando.\n\nSem medição em tempo real, esse vazamento só aparece na conta do mês.\n\nCom a Musca, o alerta chega na hora.\n\n(Gráfico do vídeo é um exemplo ilustrativo.)\n\nComente ÁGUA e mostramos como funciona.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
