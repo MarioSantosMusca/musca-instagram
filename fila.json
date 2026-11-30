@@ -46,6 +46,18 @@
       "tipo": "feed"
     },
     {
+      "id": "e01-so-um-reset",
+      "tipo": "feed",
+      "imagens": [
+        "E01-Remote-ops.jpg"
+      ],
+      "legenda": "Quantas visitas da sua equipe no último mês terminaram em um simples reset?\n\nCada deslocamento desses custa tempo de técnico, combustível e um chamado a menos atendido.\n\nCom a Musca:\n→ alertas em tempo real de cada elevador\n→ o técnico restabelece remotamente pela plataforma\n→ o Levi resolve sozinho o que for seguro resolver\n\nSua equipe vai a campo só quando precisa de verdade.\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "04-ciclo",
       "imagens": [
         "F04-Ciclo.jpg"
@@ -68,6 +80,18 @@
       "permalink": null,
       "erro": null,
       "tipo": "feed"
+    },
+    {
+      "id": "e02-resgate-remoto",
+      "tipo": "feed",
+      "imagens": [
+        "E02-Resgate.jpg"
+      ],
+      "legenda": "Pessoa presa no elevador às 2h da manhã. Quanto tempo até o resgate?\n\nCom a Musca, o técnico habilitado aciona o resgate remoto pela plataforma — sem esperar alguém chegar ao prédio.\n\n→ dupla trava de segurança, no hardware e no software\n→ só perfis técnicos, com autenticação em duas etapas\n→ tudo registrado no histórico do elevador\n\nComente RESGATE para saber como funciona.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #SegurancaPredial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
     },
     {
       "id": "06-levi",
@@ -94,6 +118,18 @@
       "tipo": "feed"
     },
     {
+      "id": "e03-mesma-equipe",
+      "tipo": "feed",
+      "imagens": [
+        "E03-Mesma-equipe.jpg"
+      ],
+      "legenda": "Crescer a carteira de elevadores sem crescer a equipe na mesma proporção.\n\nO Levi, técnico virtual da Musca, acompanha cada elevador 24 horas e avisa no Telegram, WhatsApp, SMS ou e-mail.\n\nE as regras de anomalia que sua equipe cria valem para toda a base instalada, em tempo real.\n\nComente LEVI e a gente te mostra ao vivo.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #TecnicoVirtual #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "08-mito-fato",
       "imagens": [
         "F08-Mito-fato.jpg"
@@ -118,11 +154,34 @@
       "tipo": "feed"
     },
     {
+      "id": "e04-relatorio-sindico",
+      "tipo": "feed",
+      "imagens": [
+        "E04-Relatorio-sindico.jpg"
+      ],
+      "legenda": "“O que aconteceu com o elevador?”\n\nQuando o síndico pergunta, responda com dados:\n→ conectividade\n→ viagens\n→ consumo de energia\n→ uso por dia e horário\n\nRelatórios por elevador ajudam a mostrar o valor do seu serviço — e a defender a renovação do contrato.\n\nComente RELATÓRIO e enviamos um exemplo.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #Condominio #Sindico #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "reel-01-enquanto-voce-dormia",
       "tipo": "reel",
       "video": "reel-01-enquanto-voce-dormia.mp4",
       "imagens": [],
       "legenda": "02:14. Planta vazia.\nAté as 08:00, três decisões já tinham sido tomadas — sem ninguém acordar.\n\nIsso é IoT + IA na prática: medir, entender, agir e só te avisar do que importa.\n\nComente MUSCA e receba uma demo no direct.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #Automacao #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-06-elevador-sem-deslocamento",
+      "tipo": "reel",
+      "video": "reel-06-elevador-sem-deslocamento.mp4",
+      "imagens": [],
+      "legenda": "Chamado de elevador parado às 21h47. Resolvido às 21h51 — sem ninguém sair da base.\n\nIsso é Remote Ops: alerta em tempo real, técnico atuando pela plataforma e o Levi ajudando no diagnóstico.\n\n(Horários do vídeo são um exemplo ilustrativo.)\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
