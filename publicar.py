@@ -4,7 +4,8 @@
 Uso:
   python3 publicar.py --descobrir   # encontra e grava o ID da conta do Instagram
   python3 publicar.py --checar      # só valida acesso, sem publicar
-  python3 publicar.py               # publica o próximo post pendente
+  python3 publicar.py --tipo feed   # publica o próximo post de feed (imagem ou carrossel)
+  python3 publicar.py --tipo reel   # publica o próximo Reel
 
 O token NÃO fica neste repositório: o ambiente injeta a credencial nas
 chamadas para graph.facebook.com. Para rodar em outro lugar, defina IG_TOKEN.
@@ -53,8 +54,8 @@ def descobrir(fila):
     raise RuntimeError(f'Nenhuma conta do Instagram encontrada nas páginas: {paginas}')
 
 
-def esperar_container(fila, cid):
-    for _ in range(30):
+def esperar_container(fila, cid, tentativas=30):
+    for _ in range(tentativas):
         st = api(fila, 'GET', cid, {'fields': 'status_code,status'})
         if st.get('status_code') == 'FINISHED':
             return
@@ -67,6 +68,13 @@ def esperar_container(fila, cid):
 def publicar(fila, post):
     ig, base = fila['config']['ig_user_id'], fila['config']['image_base_url']
     urls = [base + img for img in post['imagens']]
+    if post.get('tipo') == 'reel':
+        cid = api(fila, 'POST', f'{ig}/media', {'media_type': 'REELS', 'share_to_feed': 'true',
+                                                'video_url': fila['config']['video_base_url'] + post['video'],
+                                                'caption': post['legenda']})['id']
+        esperar_container(fila, cid, tentativas=72)
+        mid = api(fila, 'POST', f'{ig}/media_publish', {'creation_id': cid})['id']
+        return api(fila, 'GET', mid, {'fields': 'permalink'}).get('permalink')
     if len(urls) == 1:
         cid = api(fila, 'POST', f'{ig}/media', {'image_url': urls[0], 'caption': post['legenda']})['id']
     else:
@@ -93,7 +101,9 @@ def main():
         print(api(fila, 'GET', ig, {'fields': 'username,media_count'}))
         print(api(fila, 'GET', f'{ig}/content_publishing_limit', {'fields': 'quota_usage,config'}))
         return
-    pendentes = [p for p in fila['posts'] if p['status'] == 'pendente']
+    tipo = sys.argv[sys.argv.index('--tipo') + 1] if '--tipo' in sys.argv else 'feed'
+    quer = (lambda p: p.get('tipo') == 'reel') if tipo == 'reel' else (lambda p: p.get('tipo') != 'reel')
+    pendentes = [p for p in fila['posts'] if p['status'] == 'pendente' and quer(p)]
     if not pendentes:
         print('FILA_VAZIA: nenhum post pendente.')
         return

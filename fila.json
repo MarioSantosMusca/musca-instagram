@@ -2,7 +2,8 @@
   "config": {
     "ig_user_id": null,
     "graph_version": "v23.0",
-    "image_base_url": "https://raw.githubusercontent.com/MarioSantosMusca/musca-instagram/main/posts/"
+    "image_base_url": "https://raw.githubusercontent.com/MarioSantosMusca/musca-instagram/main/posts/",
+    "video_base_url": "https://raw.githubusercontent.com/MarioSantosMusca/musca-instagram/main/reels/"
   },
   "posts": [
     {
@@ -14,7 +15,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "02-carrossel-5-sinais",
@@ -28,7 +30,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "carrossel"
     },
     {
       "id": "03-custo-da-parada",
@@ -39,7 +42,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "04-ciclo",
@@ -50,7 +54,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "05-anomalias",
@@ -61,7 +66,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "06-levi",
@@ -72,7 +78,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "07-smart-meters",
@@ -83,7 +90,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "08-mito-fato",
@@ -94,7 +102,8 @@
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
-      "erro": null
+      "erro": null,
+      "tipo": "feed"
     },
     {
       "id": "09-cta-demo",
@@ -102,6 +111,62 @@
         "F09-CTA-demo.jpg"
       ],
       "legenda": "Na demonstração:\n01 Mapeamos seus equipamentos críticos\n02 Mostramos o painel e o Levi ao vivo\n03 Estimamos o ganho para o seu cenário\n\nSem compromisso, com quem entende de operação.\n\nComente DEMO ou toque no link da bio para agendar.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoIndustrial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null,
+      "tipo": "feed"
+    },
+    {
+      "id": "reel-01-enquanto-voce-dormia",
+      "tipo": "reel",
+      "video": "reel-01-enquanto-voce-dormia.mp4",
+      "imagens": [],
+      "legenda": "02:14. Planta vazia.\nAté as 08:00, três decisões já tinham sido tomadas — sem ninguém acordar.\n\nIsso é IoT + IA na prática: medir, entender, agir e só te avisar do que importa.\n\nComente MUSCA e receba uma demo no direct.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #Automacao #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-02-iot-ia-em-30s",
+      "tipo": "reel",
+      "video": "reel-02-iot-ia-em-30s.mp4",
+      "imagens": [],
+      "legenda": "Medir. Diagnosticar. Intervir. Aprender.\n\nEm 25 segundos, o que muda quando a sua operação deixa de só monitorar e passa a agir.\n\nSalve para mostrar para o seu time. Link na bio para ver na sua operação.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #DigitalTwin #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-03-pergunte-ao-levi",
+      "tipo": "reel",
+      "video": "reel-03-pergunte-ao-levi.mp4",
+      "imagens": [],
+      "legenda": "“Quando é a próxima manutenção?” — e a resposta vem na hora, explicada.\n\nO Levi é a IA da Musca: acompanha seus equipamentos 24h e conversa no app, no Telegram ou por e-mail.\n\nComente LEVI que a gente te mostra ao vivo.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #IAGenerativa #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-04-a-conta-da-parada",
+      "tipo": "reel",
+      "video": "reel-04-a-conta-da-parada.mp4",
+      "imagens": [],
+      "legenda": "Você já fez essa conta para a sua fábrica?\n\nProdução perdida + equipe parada + corretiva urgente + atrasos. Multiplique pelas horas paradas do mês.\n\n(Valores do vídeo são um exemplo ilustrativo.)\n\nComente CUSTO e fazemos a conta do seu cenário com você.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoDeCustos #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "reel-05-mito-fato",
+      "tipo": "reel",
+      "video": "reel-05-mito-fato.mp4",
+      "imagens": [],
+      "legenda": "“IoT precisa de internet perfeita.” Não precisa.\n\nO novo módulo da Musca continua trabalhando quando a internet cai, guarda todos os dados e se atualiza sozinho — sem visita técnica.\n\nQual outro mito sobre IoT você já ouviu? Conta aqui nos comentários.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoIndustrial #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
