@@ -1,1 +1,111 @@
-{"posts": []}
+{
+  "config": {
+    "ig_user_id": null,
+    "graph_version": "v23.0",
+    "image_base_url": "https://raw.githubusercontent.com/MarioSantosMusca/musca-instagram/main/posts/"
+  },
+  "posts": [
+    {
+      "id": "01-manifesto",
+      "imagens": [
+        "F01-Manifesto.jpg"
+      ],
+      "legenda": "Toda parada não planejada dá sinais antes: uma vibração diferente, um consumo fora do padrão, uma conexão instável.\n\nO problema? Ninguém consegue olhar para todos os equipamentos, o tempo todo.\n\nÉ aqui que IoT e IA mudam o jogo:\n→ Sensores medem cada equipamento em tempo real\n→ A IA aprende o que é normal e sinaliza o que foge\n→ A Musca age — muitas vezes sozinha — e avisa só o que importa\n\nMenos susto. Mais operação.\n\nQuer ver isso na sua planta? Comente MUSCA que a gente te chama no direct.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoDeManutencao #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "02-carrossel-5-sinais",
+      "imagens": [
+        "F02-Carrossel-capa.jpg",
+        "C02-Slide2.jpg",
+        "C02-Slide3.jpg",
+        "C02-Slide4.jpg"
+      ],
+      "legenda": "Seja sincero: quantos destes acontecem na sua operação? 👇\n\n1. A falha é descoberta quando o equipamento já parou\n2. O técnico se desloca para resolver o que era um reset\n3. A conta de energia, gás ou água surpreende todo mês\n4. Os relatórios são planilhas que ninguém lê\n5. A preventiva segue o calendário, não a condição real\n\nMarcou 2 ou mais? Sua operação está pagando caro pelo susto.\n\nComente SINAIS e enviamos o checklist completo no direct. Salve para revisar com sua equipe.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoIndustrial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "03-custo-da-parada",
+      "imagens": [
+        "F03-Custo-da-parada.jpg"
+      ],
+      "legenda": "A conta que quase ninguém faz — e que justifica o investimento em IoT sozinha.\n\nSome:\n→ produção que deixou de sair\n→ equipe parada esperando\n→ corretiva urgente e deslocamento\n→ atrasos, multas e retrabalho\n\nAgora multiplique pelas paradas do mês.\n\nO número assusta? É exatamente esse valor que a manutenção preditiva protege.\n\nComente CUSTO e fazemos essa conta com você, para o seu cenário.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoDeCustos #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "04-ciclo",
+      "imagens": [
+        "F04-Ciclo.jpg"
+      ],
+      "legenda": "Monitorar é ver o problema. Agir é resolver.\n\nO ciclo da Musca:\n01 Medir — lê cada equipamento em tempo real\n02 Diagnosticar — entende o que é normal e o que foge\n03 Intervir — atua e restabelece, muitas vezes sozinha\n04 Aprender — fica melhor a cada volta\n\nCiclo fechado = menos paradas, menos deslocamentos, mais previsibilidade.\n\nQuer ver o ciclo rodando? Comente DEMO.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #DigitalTwin #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "05-anomalias",
+      "imagens": [
+        "F05-Anomalias.jpg"
+      ],
+      "legenda": "Manutenção preditiva não é bola de cristal. É dado.\n\nA Musca aprende o comportamento normal de cada equipamento. Quando algo foge do padrão, você fica sabendo — com tempo de agir no seu ritmo, não no susto.\n\n→ Anomalias por equipamento e por tipo\n→ Tempo médio para resolver\n→ O que já foi resolvido pelo Levi, nosso assistente de IA\n\nComente PREDITIVA e mostramos como funciona com equipamentos como os seus.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #Confiabilidade #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "06-levi",
+      "imagens": [
+        "F06-Levi.jpg"
+      ],
+      "legenda": "Conheça o Levi, a inteligência da Musca que conversa com você.\n\n→ Um resumo da operação em português de gente — sem planilha, sem termo técnico\n→ Onde você já está: no app, no Telegram ou por e-mail\n→ Pergunte o que quiser e ele responde na hora\n\nComente LEVI e a gente te mostra ao vivo.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #IAGenerativa #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "07-smart-meters",
+      "imagens": [
+        "F07-Smart-meters.jpg"
+      ],
+      "legenda": "Descobrir o desperdício só na conta do mês é tarde demais.\n\nCom medidores inteligentes da Musca:\n→ Gás: consumo e vazamento\n→ Água: vazão e vazamento noturno\n→ Energia: consumo em tempo real e fator de potência\n\nE relatórios prontos para a pauta ESG, em PDF e Excel.\n\nComente ESG e enviamos um exemplo de relatório.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #EficienciaEnergetica #ESG #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "08-mito-fato",
+      "imagens": [
+        "F08-Mito-fato.jpg"
+      ],
+      "legenda": "Mito comum na indústria — e um dos motivos para adiar o investimento.\n\nO novo módulo da Musca:\n→ continua trabalhando quando a internet cai\n→ guarda todos os dados\n→ se atualiza sozinho, sem visita técnica\n\nQual outro mito você já ouviu sobre IoT? Conta aqui nos comentários.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "09-cta-demo",
+      "imagens": [
+        "F09-CTA-demo.jpg"
+      ],
+      "legenda": "Na demonstração:\n01 Mapeamos seus equipamentos críticos\n02 Mostramos o painel e o Levi ao vivo\n03 Estimamos o ganho para o seu cenário\n\nSem compromisso, com quem entende de operação.\n\nComente DEMO ou toque no link da bio para agendar.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoIndustrial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    }
+  ]
+}
