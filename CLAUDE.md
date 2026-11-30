@@ -26,8 +26,8 @@ Canvas de design com todas as peças: https://claude.ai/artifact/1Khjqi5hXdYq3Dy
 - Serviços em operação: Monitorar, Remote Ops, Levi (técnico virtual), medição de gás/água/energia.
   Preditivo: "em breve". O usuário optou por manter as peças atuais que citam preditiva.
 - Nunca inventar números de economia. Exemplos ilustrativos devem dizer isso na peça e na legenda.
-- Case de gás (fábrica de louças sanitárias na PB): aguardando autorização do cliente — não publicar
-  nem citar o nome do cliente até o usuário confirmar.
+- Case de gás: publicar SEMPRE como "caso de uma multinacional". Nunca citar o nome do cliente,
+  o setor ou a cidade. O valor de ~R$ 1 milhão/ano é projeção e deve ser dito assim.
 - Cada peça termina com uma palavra-chave para comentar (MUSCA, ÁGUA, GÁS, REMOTO, LEVI...).
 
 ## Leads
@@ -38,7 +38,5 @@ Canvas de design com todas as peças: https://claude.ai/artifact/1Khjqi5hXdYq3Dy
 - Respostas automáticas a leads: ainda NÃO aprovadas. Nunca citar preços; encaminhar ao comercial.
 
 ## Pendências (em 30/11/2026)
-- Confirmar horário das publicações (sugestão: 8h Brasília; feed seg/qua/sex, Reels qui) e então criar
-  as tarefas agendadas.
+- Publicações agendadas (tarefas "Instagram Musca · feed" seg/qua/sex e "· Reels" qui, às 7h57 Brasília).
 - Escrever o roteiro de respostas automáticas (comentários e direct) para aprovação.
-- Autorização do cliente para publicar o case de gás.

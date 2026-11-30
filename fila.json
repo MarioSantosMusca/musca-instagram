@@ -58,6 +58,21 @@
       "tipo": "feed"
     },
     {
+      "id": "case-gas-multinacional",
+      "tipo": "carrossel",
+      "imagens": [
+        "K01-Case-capa.jpg",
+        "K02-Case-resultados.jpg",
+        "K03-Case-como.jpg",
+        "K04-Case-cta.jpg"
+      ],
+      "legenda": "Caso real: uma multinacional reduziu em 11,7% o consumo de gás do secador contínuo.\n\nA planta consome cerca de 9.000 m³ de gás por dia. No piloto, a Musca passou a medir o gás em tempo real nos pontos de consumo.\n\nO que mudou, em relação à média do trimestre anterior:\n→ −11,7% no consumo de gás do secador contínuo\n→ −8,9% no consumo de gás geral da unidade\n→ 272 toneladas de CO₂ a menos\n\nComo: monitoramento em tempo real, alerta assim que o consumo saiu do padrão e correção do processo com a equipe da planta.\n\nA projeção é de cerca de R$ 1 milhão por ano em gás, em uma única unidade.\n\nQuanto gás a sua planta consome por dia? Comente GÁS e fazemos a conta com você.\n.\n.\n#GasNatural #EficienciaEnergetica #ESG #IoTIndustrial #Industria40 #GestaoDeEnergia #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
       "id": "e01-so-um-reset",
       "tipo": "feed",
       "imagens": [
