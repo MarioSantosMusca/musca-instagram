@@ -35,7 +35,10 @@ Canvas de design com todas as peças: https://claude.ai/artifact/1Khjqi5hXdYq3Dy
 - CRM: planilha Google "CRM Musca" no Drive de contato@musca.io (via conector Google Drive).
   Área interna com base de conhecimento (preços, case) no artifact privado
   https://claude.ai/artifact/VrCA5o5Vu3fn6FJgso1ciG (coleção `base`, documento `conhecimento`).
-- Respostas automáticas a leads: ainda NÃO aprovadas. Nunca citar preços; encaminhar ao comercial.
+- Respostas automáticas (opção A, escolhida pelo usuário em 30/11/2026 após ver os textos): só comentários
+  com palavra-chave recebem resposta automática (pública + direct), com os textos fixos do `responder.py`.
+  Conversas do direct NÃO são respondidas automaticamente: a tarefa só avisa o usuário com um resumo e uma
+  sugestão de resposta. Nunca citar preços, prazos ou condições. Nunca gravar dados de leads aqui (repo público).
 
 ## Pendências (em 30/11/2026)
 - Publicações agendadas (tarefas "Instagram Musca · feed" seg/qua/sex e "· Reels" qui, às 7h57 Brasília).
