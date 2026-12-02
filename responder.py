@@ -103,6 +103,23 @@ def contexto():
     return ig, pagina['id'], pagina['access_token']
 
 
+# Respostas públicas aprovadas em 02/12/2026. Alternam para o Instagram não tratar como spam.
+PUBLICAS = [
+    'Oi @{u}! 👋 Te mandamos os detalhes no direct. Se preferir falar agora com nosso time, chama no WhatsApp: {w}',
+    '@{u}, obrigado pelo interesse! Já te enviamos uma mensagem no direct 📩 Para atendimento imediato: WhatsApp {w}',
+    'Oi @{u}! Mandamos o material no direct. Quer conversar com um especialista? É só chamar no WhatsApp {w} 💬',
+    '@{u}, te respondemos no direct! 🙂 Se for mais prático, fale com a Musca pelo WhatsApp: {w}',
+]
+PUBLICA_SEM_DIRECT = 'Oi @{u}! Obrigado pelo interesse 🙂 Fala com nosso time pelo WhatsApp {w} ou pelo e-mail {e}'
+
+
+def resposta_publica(usuario, comment_id, dm_ok):
+    if not dm_ok:
+        return PUBLICA_SEM_DIRECT.format(u=usuario, w=WHATS, e=EMAIL)
+    i = sum(ord(ch) for ch in str(comment_id)) % len(PUBLICAS)
+    return PUBLICAS[i].format(u=usuario, w=WHATS)
+
+
 def mensagem_direct(chave):
     return f'{ROTEIRO[chave]}\n\n{PERGUNTAS}\n\n{CONTATO}'
 
@@ -136,9 +153,7 @@ def comentarios(teste):
             except RuntimeError as e:
                 dm_ok = False
                 lead['erro_direct'] = str(e)[:200]
-            publica = (f"Oi @{c.get('username')}! Te mandamos uma mensagem no direct 📩" if dm_ok else
-                       f"Oi @{c.get('username')}! Obrigado pelo interesse. Fala com a gente no WhatsApp {WHATS} "
-                       f"ou pelo e-mail {EMAIL} 🙂")
+            publica = resposta_publica(c.get('username'), c['id'], dm_ok)
             api('POST', f"{c['id']}/replies", {'message': publica})
             lead['direct_enviado'] = dm_ok
             leads.append(lead)
