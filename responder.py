@@ -59,8 +59,17 @@ ROTEIRO = {
                 'algo foge do padrão.',
     'CONSUMO': 'Oi! Aqui é da Musca. Medimos água e gás por máquina e por turno, e avisamos quando um turno '
                'foge do padrão.',
+    'PARCEIRO': 'Oi! Aqui é da Musca. Que bom que você quer ser parceiro. O programa é para empresas de manutenção: '
+                'a sua equipe instala e atende o cliente, e a Musca entra com a plataforma, o Levi e o '
+                'comissionamento remoto. Assim você oferece monitoramento 24h e atendimento remoto com o seu '
+                'telefone de suporte.',
 }
-SINONIMOS = {'RELATORIOS': 'RELATORIO', 'REMOTE': 'REMOTO', 'AGUAS': 'AGUA'}
+PERGUNTAS_ESPECIAIS = {
+    'PARCEIRO': ('Para eu te mandar o exemplo certo, me conta rapidinho:\n'
+                 '1) Qual é a sua empresa e a cidade?\n'
+                 '2) Quantos elevadores vocês atendem hoje?'),
+}
+SINONIMOS = {'RELATORIOS': 'RELATORIO', 'REMOTE': 'REMOTO', 'AGUAS': 'AGUA', 'PARCEIROS': 'PARCEIRO', 'PARCERIA': 'PARCEIRO'}
 
 
 def norm(s):
@@ -121,7 +130,7 @@ def resposta_publica(usuario, comment_id, dm_ok):
 
 
 def mensagem_direct(chave):
-    return f'{ROTEIRO[chave]}\n\n{PERGUNTAS}\n\n{CONTATO}'
+    return f'{ROTEIRO[chave]}\n\n{PERGUNTAS_ESPECIAIS.get(chave, PERGUNTAS)}\n\n{CONTATO}'
 
 
 def comentarios(teste):
