@@ -28,6 +28,8 @@ Canvas de design com todas as peças: https://claude.ai/artifact/1Khjqi5hXdYq3Dy
 - Nunca inventar números de economia. Exemplos ilustrativos devem dizer isso na peça e na legenda.
 - Case de gás: publicar SEMPRE como "caso de uma multinacional". Nunca citar o nome do cliente,
   o setor ou a cidade. O valor de ~R$ 1 milhão/ano é projeção e deve ser dito assim.
+- Reels SEMPRE com música de fundo original (fonte-reels/trilhas, compostas por compor.py; nunca música de terceiros).
+  O encode.sh já mistura a trilha e normaliza em -16 LUFS.
 - Cada peça termina com uma palavra-chave para comentar (MUSCA, ÁGUA, GÁS, REMOTO, LEVI...).
 
 ## Leads
