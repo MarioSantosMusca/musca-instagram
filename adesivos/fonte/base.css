@@ -1,0 +1,11 @@
+@page{margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.h{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.mono{font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.16em}
+.b{font-family:Inter,sans-serif}
+.navy{background:#0B1024;color:#F3F0E8;background-image:radial-gradient(rgba(169,224,52,.20) .35mm,transparent .4mm);background-size:3.2mm 3.2mm}
+.logo{display:inline-flex;align-items:flex-start;gap:.8mm}
+.logo .w{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-.02em}
+.logo .dots{display:flex;gap:.7mm}
+.logo .dots i{display:block;border-radius:50%}
