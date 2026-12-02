@@ -339,6 +339,56 @@
       "publicado_em": null,
       "permalink": null,
       "erro": null
+    },
+    {
+      "id": "natal-2026-reel",
+      "tipo": "reel",
+      "data": "2026-12-24",
+      "imagens": [],
+      "video": "reel-09-natal.mp4",
+      "legenda": "Ceia na mesa. Levi de plantão. 🎄\n\nEnquanto vocês celebram com quem amam, o Levi segue acompanhando cada equipamento — e só avisa se for preciso.\n\nFeliz Natal da equipe Musca!\n.\n.\n#BoasFestas #IoT #IoTIndustrial #InteligenciaArtificial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "natal-2026-post",
+      "tipo": "feed",
+      "data": "2026-12-25",
+      "imagens": [
+        "N01-Natal.jpg"
+      ],
+      "legenda": "Feliz Natal, de quem não desliga.\n\nObrigado a cada cliente, parceiro e integrante da nossa equipe por 2026. Foi um ano de muito aprendizado — e de muita operação acompanhada.\n\nQue o seu Natal seja leve. Por aqui, o Levi segue de plantão.\n\nCom carinho, equipe Musca.\n.\n.\n#BoasFestas #IoT #IoTIndustrial #InteligenciaArtificial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "ano-novo-2026-reel",
+      "tipo": "reel",
+      "data": "2026-12-31",
+      "imagens": [],
+      "video": "reel-10-retrospectiva-2026.mp4",
+      "legenda": "2026 em 15 segundos.\n\nNovo módulo que segue medindo sem internet. −11,7% de gás num caso real de uma multinacional. E o começo da reconstrução da nossa plataforma.\n\nEm 2027, a Musca fica mais inteligente. Ative as notificações para acompanhar.\n\nFeliz Ano Novo!\n.\n.\n#BoasFestas #IoT #IoTIndustrial #InteligenciaArtificial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
+    },
+    {
+      "id": "ano-novo-2027-post",
+      "tipo": "feed",
+      "data": "2027-01-01",
+      "imagens": [
+        "N02-Ano-novo.jpg"
+      ],
+      "legenda": "Feliz 2027! 🎉\n\nQue este ano comece com a sua operação medida, acompanhada e agindo antes do problema. Menos susto. Mais operação.\n\nPara começar o ano: comente SINAIS e receba no direct o checklist dos 5 sinais de manutenção reativa.\n.\n.\n#BoasFestas #IoT #IoTIndustrial #InteligenciaArtificial #musca",
+      "status": "pendente",
+      "publicado_em": null,
+      "permalink": null,
+      "erro": null
     }
   ]
 }

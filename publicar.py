@@ -127,7 +127,12 @@ def main():
     tipo = sys.argv[sys.argv.index('--tipo') + 1] if '--tipo' in sys.argv else 'feed'
     quer = (lambda p: p.get('tipo') == 'reel') if tipo == 'reel' else (lambda p: p.get('tipo') != 'reel')
     sincronizar(fila, ig)
-    pendentes = [p for p in fila['posts'] if p['status'] == 'pendente' and quer(p)]
+    # Itens com "data" (AAAA-MM-DD, horário de Brasília) só saem nesse dia e passam na frente da fila.
+    from zoneinfo import ZoneInfo
+    hoje = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+    candidatos = [p for p in fila['posts'] if p['status'] == 'pendente' and quer(p)]
+    do_dia = [p for p in candidatos if p.get('data') == hoje]
+    pendentes = do_dia or [p for p in candidatos if not p.get('data')]
     if not pendentes:
         print('FILA_VAZIA: nenhum post pendente.')
         return
