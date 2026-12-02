@@ -90,6 +90,29 @@ def publicar(fila, post):
     return api(fila, 'GET', mid, {'fields': 'permalink'}).get('permalink')
 
 
+def chave_legenda(texto):
+    return ' '.join((texto or '').split())[:120]
+
+
+def sincronizar(fila, ig):
+    """Marca como publicado tudo que já está no Instagram com a mesma legenda.
+
+    Assim nada é publicado duas vezes, mesmo que uma execução anterior não tenha
+    conseguido salvar a fila no repositório."""
+    feitos = {}
+    for m in api(fila, 'GET', f'{ig}/media', {'fields': 'caption,permalink,timestamp', 'limit': 50}).get('data', []):
+        feitos.setdefault(chave_legenda(m.get('caption')), m)
+    mudou = False
+    for p in fila['posts']:
+        m = feitos.get(chave_legenda(p['legenda']))
+        if p['status'] != 'publicado' and m:
+            p.update(status='publicado', erro=None, permalink=m.get('permalink'), publicado_em=m.get('timestamp'))
+            print(f"JA_PUBLICADO: {p['id']} -> {m.get('permalink')}")
+            mudou = True
+    if mudou:
+        salvar(fila)
+
+
 def main():
     fila = carregar()
     if '--descobrir' in sys.argv or not fila['config']['ig_user_id']:
@@ -103,6 +126,7 @@ def main():
         return
     tipo = sys.argv[sys.argv.index('--tipo') + 1] if '--tipo' in sys.argv else 'feed'
     quer = (lambda p: p.get('tipo') == 'reel') if tipo == 'reel' else (lambda p: p.get('tipo') != 'reel')
+    sincronizar(fila, ig)
     pendentes = [p for p in fila['posts'] if p['status'] == 'pendente' and quer(p)]
     if not pendentes:
         print('FILA_VAZIA: nenhum post pendente.')
