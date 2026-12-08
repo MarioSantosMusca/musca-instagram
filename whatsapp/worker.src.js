@@ -198,11 +198,34 @@ export default {
     if (req.method === 'POST') {
       let corpo;
       try { corpo = await req.json(); } catch { return new Response('ok'); }
+      ctx.waitUntil(env.CONVERSAS.put('ultimo_webhook', JSON.stringify({ quando: new Date().toISOString(), campos: (corpo.entry || []).flatMap((e) => (e.changes || []).map((c) => c.field)) }), { expirationTtl: 30 * 86400 }));
       ctx.waitUntil(processar(env, corpo).catch((e) => registrar(env, { quando: new Date().toISOString(), marca: 'falha', erro: String(e) })));
       return new Response('ok', { status: 200 });
     }
     return new Response('método não suportado', { status: 405 });
   },
+
+  // Verificação periódica (Cron do Cloudflare): garante que a conta do WhatsApp está ligada a este app
+  // e grava um diagnóstico em KV ("diag") para o Claude conferir.
+  async scheduled(evento, env, ctx) {
+    ctx.waitUntil(diagnosticar(env));
+  },
 };
+
+async function graph(env, metodo, caminho) {
+  const r = await fetch(`${GRAPH}/${caminho}`, { method: metodo, headers: { Authorization: 'Bearer ' + env.WHATSAPP_TOKEN } });
+  return { status: r.status, corpo: (await r.text()).slice(0, 600) };
+}
+
+async function diagnosticar(env) {
+  const d = { quando: new Date().toISOString(), tem_token: !!env.WHATSAPP_TOKEN };
+  if (env.WHATSAPP_TOKEN) {
+    d.numero = await graph(env, 'GET', `${env.PHONE_ID}?fields=display_phone_number,verified_name,quality_rating,code_verification_status`);
+    d.apps_antes = await graph(env, 'GET', `${env.WABA_ID}/subscribed_apps`);
+    if (!d.apps_antes.corpo.includes('"id"')) d.assinar = await graph(env, 'POST', `${env.WABA_ID}/subscribed_apps`);
+    d.apps_depois = await graph(env, 'GET', `${env.WABA_ID}/subscribed_apps`);
+  }
+  await env.CONVERSAS.put('diag', JSON.stringify(d), { expirationTtl: 30 * 86400 });
+}
 
 export { decidir, T, FAQ };
