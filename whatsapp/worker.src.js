@@ -218,6 +218,8 @@ async function graph(env, metodo, caminho) {
 }
 
 async function diagnosticar(env) {
+  const anterior = await env.CONVERSAS.get('diag', 'json');
+  if (anterior && anterior.tem_token && Date.now() - Date.parse(anterior.quando) < 3600e3) return;
   const d = { quando: new Date().toISOString(), tem_token: !!env.WHATSAPP_TOKEN };
   if (env.WHATSAPP_TOKEN) {
     d.numero = await graph(env, 'GET', `${env.PHONE_ID}?fields=display_phone_number,verified_name,quality_rating,code_verification_status`);
