@@ -13,6 +13,21 @@ Responda sempre em português do Brasil, de forma didática: um passo de cada ve
   dos Reels (HTML + Playwright + ffmpeg) e roteiros em JSON.
 - Este repositório é PÚBLICO: nada de preços, dados de leads ou resultados de clientes sem autorização.
 
+## Acessos (preferência do usuário, 08/12/2026)
+- Sempre que entrar uma ferramenta nova, pedir logo no início um token de GESTÃO (acesso completo) pelo
+  formulário seguro (request_credential), para o Claude diagnosticar e corrigir sozinho, sem o usuário navegar
+  em telas. Nunca pedir token pelo chat. O formulário às vezes aparece antes de o usuário ter o token: nesse caso
+  ele escreve "pode abrir o formulário".
+- Meta: token do usuário do sistema "musca-publicador" (graph.facebook.com). Cloudflare: token "Claude"
+  (api.cloudflare.com), conta Contato@musca.io's Account.
+
+## WhatsApp (robô de atendimento)
+- Código em `whatsapp/` (Cloudflare Worker "musca-whatsapp", https://musca-whatsapp.musca.workers.dev).
+  `python3 whatsapp/build.py` gera worker.js; deploy pela API do Cloudflare (keep_bindings secret_text).
+- KV "CONVERSAS" (id 7c234e6654354ae4907586ed14001499): estado:<wa_id>, log:<data>:<id>, diag, ultimo_webhook.
+- Número de teste +1 555 630-6312 (phone id 1470113422859462, WABA 1855266562286961).
+- BOT_ATIVO="nao" até confirmar o recebimento das mensagens; textos aprovados em 08/12/2026.
+
 ## Padrão visual
 Fundos navy #0B1024 (grade de pontos lima) e creme #F3F0E8 alternados; destaque lima #A9E034 no navy e
 azul #2E46D8 no creme; Space Grotesk (títulos), Inter (texto), JetBrains Mono (rótulos em caixa alta);
