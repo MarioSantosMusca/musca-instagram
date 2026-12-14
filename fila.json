@@ -40,9 +40,9 @@
         "G01-Alimentos.jpg"
       ],
       "legenda": "Na indústria de alimentos e bebidas, água é ingrediente, é limpeza e é resfriamento.\n\nE é também um dos custos que menos se enxerga no dia a dia.\n\nCom a medição em tempo real da Musca:\n→ vazão por ponto de consumo\n→ alerta quando o consumo foge do padrão\n→ relatórios por período, prontos para a gestão\n\nComente ÁGUA e mostramos como medir na sua planta.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #IndustriaDeAlimentos #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-04T10:57:56+0000",
+      "permalink": "https://www.instagram.com/p/Dghivssj5FZ/",
       "erro": null
     },
     {
@@ -51,9 +51,9 @@
         "F03-Custo-da-parada.jpg"
       ],
       "legenda": "A conta que quase ninguém faz — e que justifica o investimento em IoT sozinha.\n\nSome:\n→ produção que deixou de sair\n→ equipe parada esperando\n→ corretiva urgente e deslocamento\n→ atrasos, multas e retrabalho\n\nAgora multiplique pelas paradas do mês.\n\nO número assusta? É exatamente esse valor que a manutenção preditiva protege.\n\nComente CUSTO e fazemos essa conta com você, para o seu cenário.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #GestaoDeCustos #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-07T10:58:04+0000",
+      "permalink": "https://www.instagram.com/p/DgpRJMhjhG3/",
       "erro": null,
       "tipo": "feed"
     },
@@ -67,9 +67,9 @@
         "K04-Case-cta.jpg"
       ],
       "legenda": "Caso real: uma multinacional reduziu em 11,7% o consumo de gás do secador contínuo.\n\nA planta consome cerca de 9.000 m³ de gás por dia. No piloto, a Musca passou a medir o gás em tempo real nos pontos de consumo.\n\nO que mudou, em relação à média do trimestre anterior:\n→ −11,7% no consumo de gás do secador contínuo\n→ −8,9% no consumo de gás geral da unidade\n→ 272 toneladas de CO₂ a menos\n\nComo: monitoramento em tempo real, alerta assim que o consumo saiu do padrão e correção do processo com a equipe da planta.\n\nA projeção é de cerca de R$ 1 milhão por ano em gás, em uma única unidade.\n\nQuanto gás a sua planta consome por dia? Comente GÁS e fazemos a conta com você.\n.\n.\n#GasNatural #EficienciaEnergetica #ESG #IoTIndustrial #Industria40 #GestaoDeEnergia #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-09T10:58:07+0000",
+      "permalink": "https://www.instagram.com/p/DguavZPlyBr/",
       "erro": null
     },
     {
@@ -79,9 +79,9 @@
         "E01-Remote-ops.jpg"
       ],
       "legenda": "Quantas visitas da sua equipe no último mês terminaram em um simples reset?\n\nCada deslocamento desses custa tempo de técnico, combustível e um chamado a menos atendido.\n\nCom a Musca:\n→ alertas em tempo real de cada elevador\n→ o técnico restabelece remotamente pela plataforma\n→ o Levi resolve sozinho o que for seguro resolver\n\nSua equipe vai a campo só quando precisa de verdade.\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-11T10:57:54+0000",
+      "permalink": "https://www.instagram.com/p/DgzkS9AjHEW/",
       "erro": null
     },
     {
@@ -91,6 +91,24 @@
         "G02-Hospitais.jpg"
       ],
       "legenda": "Um hospital não fecha. O consumo de gás e água também não.\n\nCozinha, lavanderia, aquecimento — tudo funcionando 24 horas.\n\nCom a Musca, gás e água são medidos o tempo todo, com alerta na hora em que algo foge do padrão. Vazamento não espera a próxima conta para aparecer.\n\nComente HOSPITAL e conversamos sobre a sua estrutura.\n.\n.\n#EficienciaHidrica #GestaoDeEnergia #ESG #IoT #IoTIndustrial #GestaoHospitalar #Facilities #musca",
+      "status": "publicado",
+      "publicado_em": "2026-12-14T10:57:51+0000",
+      "permalink": "https://www.instagram.com/p/Dg7Sr3bDUNB/",
+      "erro": null
+    },
+    {
+      "id": "nm-nova-musca",
+      "tipo": "carrossel",
+      "data": "2026-12-16",
+      "imagens": [
+        "NM01-Capa.jpg",
+        "NM02-Sindico.jpg",
+        "NM03-Equipamentos.jpg",
+        "NM04-Vida-util.jpg",
+        "NM05-Anomalias.jpg",
+        "NM06-CTA.jpg"
+      ],
+      "legenda": "A Musca está ganhando cara nova. 👀\n\nEstamos redesenhando a plataforma para que qualquer pessoa entenda, num olhar, como estão os equipamentos:\n→ Um ícone para cada tipo de equipamento\n→ Verde é tudo certo, amarelo é atenção, vermelho é crítico\n→ O síndico recebe um aviso claro, só quando importa\n→ A vida útil de cada peça, com a troca recomendada em destaque (preditivo em breve)\n→ As anomalias da planta num só painel\n\nAs telas são uma proposta de UX com dados de demonstração. A nova Musca chega em breve.\n\nQuer ver antes de todo mundo? Comente DEMO.\n\n#manutencao #iot #inteligenciaartificial #elevadores #condominios #industria #ux #musca",
       "status": "pendente",
       "publicado_em": null,
       "permalink": null,
@@ -258,9 +276,9 @@
       "video": "reel-01-enquanto-voce-dormia.mp4",
       "imagens": [],
       "legenda": "02:14. Planta vazia.\nAté as 08:00, três decisões já tinham sido tomadas — sem ninguém acordar.\n\nIsso é IoT + IA na prática: medir, entender, agir e só te avisar do que importa.\n\nComente MUSCA e receba uma demo no direct.\n.\n.\n#IoT #IoTIndustrial #Industria40 #InteligenciaArtificial #ManutencaoPreditiva #Automacao #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-03T10:59:00+0000",
+      "permalink": "https://www.instagram.com/reel/Dge-B3BsXqX/",
       "erro": null
     },
     {
@@ -269,9 +287,9 @@
       "video": "reel-06-elevador-sem-deslocamento.mp4",
       "imagens": [],
       "legenda": "Chamado de elevador parado às 21h47. Resolvido às 21h51 — sem ninguém sair da base.\n\nIsso é Remote Ops: alerta em tempo real, técnico atuando pela plataforma e o Levi ajudando no diagnóstico.\n\n(Horários do vídeo são um exemplo ilustrativo.)\n\nComente REMOTO e te mostramos funcionando.\n.\n.\n#Elevadores #ManutencaoDeElevadores #IoT #InteligenciaArtificial #GestaoDeManutencao #RemoteOps #musca",
-      "status": "pendente",
-      "publicado_em": null,
-      "permalink": null,
+      "status": "publicado",
+      "publicado_em": "2026-12-10T10:58:06+0000",
+      "permalink": "https://www.instagram.com/reel/Dgw_favMaAT/",
       "erro": null
     },
     {
